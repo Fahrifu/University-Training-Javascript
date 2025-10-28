@@ -1,5 +1,5 @@
 // Task 1
-
+console.log("Task 1")
 const dailyOrders = ["Pepperoni", "Margherita", "Hawaiian", "Pepperoni", "BBQ Chicken", "Pepperoni", "Hawaiian"];
 
 function mostPopularPizza(orders) {
@@ -24,7 +24,7 @@ const pop = mostPopularPizza(dailyOrders);
 console.log(`Most popular Pizza: ${pop.pizza} (${pop.count} orders)`);
 
 // Task 2
-
+console.log("\nTask 2")
 let groupA = ["Liam", "Sofia", "Noah"];
 let groupB = ["Emma", "Lucas", "Olivia"];
 
@@ -43,9 +43,10 @@ function interleaveGroups(groupA, groupB) {
     }
 }
 
-console.log("Workshop Interleaved:", interleaveGroups(groupA, groupB));
+console.log("Workshop interleaved:", interleaveGroups(groupA, groupB));
 
 // Task 3
+console.log("\nTask 3")
 let temperatures = [14, 17, 21, 19, 22, 18, 20];
 
 function dailyChanges(temps) {
@@ -59,6 +60,7 @@ function dailyChanges(temps) {
 console.log(" Daily weather changes:", dailyChanges(temperatures));
 
 // Task 4
+console.log("\nTask 4")
 let gear = [
   { name: "Longsword", weight: 12 },
   { name: "Steel Shield", weight: 5 },
